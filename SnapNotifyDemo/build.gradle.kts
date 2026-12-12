@@ -61,6 +61,7 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
     
     kapt(libs.hilt.compiler)
+    kapt(libs.kotlin.metadata.jvm)
     
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
